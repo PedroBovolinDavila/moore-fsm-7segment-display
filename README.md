@@ -18,7 +18,7 @@ The circuit was assembled on a breadboard using discrete logic ICs, a clock sign
 
 The FSM has four states, with transitions controlled by the input `X`.
 
-![State transition diagram](images/state-diagram.png)
+![State transition diagram](images/state_diagram.png)
 
 ### State Encoding
 
