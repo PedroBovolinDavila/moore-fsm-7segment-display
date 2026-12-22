@@ -6,19 +6,19 @@ The project was developed using TTL logic integrated circuits, with the objectiv
 
 ## Demonstration
 
-![Circuit demonstration](docs/demo.gif)
+![Circuit demonstration](images/demo.gif)
 
 ## Circuit Assembly
 
 The circuit was assembled on a breadboard using discrete logic ICs, a clock signal generator, and a 7-segment display.
 
-![Circuit assembly](docs/circuit.png)
+![Circuit assembly](images/circuit.png)
 
 ## State Transition Diagram
 
 The FSM has four states, with transitions controlled by the input `X`.
 
-![State transition diagram](docs/state-diagram.png)
+![State transition diagram](images/state-diagram.png)
 
 ### State Encoding
 
@@ -205,7 +205,7 @@ This project explores several fundamental concepts of digital electronics:
 ```text
 moore-fsm-7segment-display/
 │
-├── docs/
+├── images/
 │   ├── circuit.png
 │   ├── state-diagram.png
 │   ├── output-table.png
