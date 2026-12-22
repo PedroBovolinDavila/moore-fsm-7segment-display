@@ -144,7 +144,7 @@ The outputs depend exclusively on the current state, which is the defining chara
 | 1 | 0 | 1 | 0 | 1 | 5 |
 | 1 | 1 | 1 | 1 | 0 | 6 |
 
-![Output assignment table](docs/output-table.png)
+![Output assignment table](docs/output_table.png)
 
 ## Hardware Components
 
